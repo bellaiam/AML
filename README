@@ -1,0 +1,51 @@
+Leukemia Gene Expression Analysis (Draft)
+Overview
+
+This repository contains a draft version of a project analyzing gene expression data from leukemia patients. The goal of the project is to develop a machine learning model that discriminates between Acute Myeloid Leukemia (AML) and Acute Lymphoblastic Leukemia (ALL) using gene expression profiles.
+
+The dataset originates from a 1999 study published in Science, which demonstrated how cancer subtypes can be classified using DNA microarrays. This notebook reproduces the main steps of the analysis and explores pathway-level representations of gene expression data for improved interpretability.
+
+Contents
+
+leukemia_gene_expression_analysis_draft.ipynb – Jupyter notebook containing the analysis draft.
+
+data/ – Folder for storing the datasets and mapping files (not included in the repo; download instructions provided in the notebook).
+
+README.md – This file.
+
+Key Features
+
+Loading and formatting of the gene expression dataset.
+
+Data preprocessing including missing value imputation.
+
+Dimensionality reduction using PCA.
+
+Exploration of pathway-level gene expression features.
+
+Visualization of engineered features.
+
+End-to-end draft pipeline for machine learning modeling.
+
+Getting Started
+
+Clone the repository:
+
+git clone <your-repo-url>
+
+
+Ensure you have the required Python packages:
+
+pip install pandas numpy matplotlib seaborn scipy tableone kaggle bioservices scikit-learn
+
+
+Download the dataset from Kaggle
+ and place it in the data/ folder.
+
+Open the notebook in Jupyter or VSCode and follow the instructions.
+
+Notes
+
+This is a draft version of the project created for application purposes. Some code cells may need refinement, and additional analyses will be added later.
+
+Do not include sensitive data in the repository; follow instructions in the notebook to download datasets via Kaggle.
